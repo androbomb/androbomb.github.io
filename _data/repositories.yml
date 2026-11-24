@@ -1,12 +1,13 @@
 github_users:
-  - torvalds
-  - alshedivat
+  - androbomb
 
 github_repos:
-  - alshedivat/al-folio
-  - twbs/bootstrap
-  - jekyll/jekyll
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - jpswalsh/academicons
-  - mathjax/MathJax
+  - cherakoi/cherakoi.github.io
+  - androbomb/dash-xrf-visualizer
+  - androbomb/chnet-xrf-raw-data-converter
+  - androbomb/ICTP-College-on-Medical-Physics-2026-AI-basics-concepts
+  - androbomb/PINN_Course_2026
+  - androbomb/kan-modulus
+  - androbomb/ganX
+  - androbomb/AIRES_API
+
