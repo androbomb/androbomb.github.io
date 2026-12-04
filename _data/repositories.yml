@@ -3,6 +3,7 @@ github_users:
 
 github_repos:
   - cherakoi/cherakoi.github.io
+  - androbomb/chnet-xrf-mosaic-builder
   - androbomb/dash-xrf-visualizer
   - androbomb/chnet-xrf-raw-data-converter
   - androbomb/ICTP-College-on-Medical-Physics-2026-AI-basics-concepts
