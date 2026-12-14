@@ -17,6 +17,13 @@ nav_order: 6
   {% endfor %}
 </div>
 
+####  GitHub Contribution Activity
+
+{% for user in site.data.repositories.github_users %}
+  {% include repository/repo_contributions.html username=user %}
+{% endfor %}
+
+
 ---
 
 <!--
@@ -36,7 +43,18 @@ nav_order: 6
 {% endif %}
 -->
 
-## GitHub Repositories
+## MA-XRF GitHub Repositories
+
+{% if site.data.repositories.github_xrf %}
+<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
+  {% for repo in site.data.repositories.github_xrf %}
+    {% include repository/repo.html repository=repo %}
+  {% endfor %}
+</div>
+{% endif %}
+
+
+## Other GitHub Repositories
 
 {% if site.data.repositories.github_repos %}
 <div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">

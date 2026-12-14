@@ -94,4 +94,8 @@ html[data-theme='dark'] {
   .repo-img-dark {
     display: block;
   }
+  // GitHub contribution calendar - dark mode
+  .github-contributions {
+    filter: invert(1) hue-rotate(180deg);
+  }
 }
