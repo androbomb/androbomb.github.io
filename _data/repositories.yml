@@ -6,6 +6,7 @@ github_xrf:
   - androbomb/chnet-xrf-mosaic-builder
   - androbomb/dash-xrf-visualizer
   - androbomb/chnet-xrf-raw-data-converter
+  - androbomb/xrf-fgk
 
 github_repos:
   - androbomb/ICTP-College-on-Medical-Physics-2026-AI-basics-concepts
